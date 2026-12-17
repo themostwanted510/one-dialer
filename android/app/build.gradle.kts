@@ -42,7 +42,7 @@ android {
 
     defaultConfig {
         // Play listing id; differs from the Kotlin namespace, which stays com.syedarhamraza.dialer.
-        applicationId = "com.syedarhamraza.onedialer"
+        applicationId = "com.simplemobiletools.dialer"
         // 29 = Android 10: RoleManager.ROLE_DIALER and the modern Telecom APIs.
         minSdk = 29
         targetSdk = flutter.targetSdkVersion
